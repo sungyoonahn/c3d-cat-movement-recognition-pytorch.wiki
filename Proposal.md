@@ -41,7 +41,7 @@
 - Modeling: OpenCV, PyTorch
 - Mobile implementation: Android Studio, Firebase
 
-5. Expectation effectiveness
+> 5. Expectation effectiveness
 - It will be helpful for the study of animal emotions
 - Meeting the needs of users
 - It will help bring people and cats closer together
